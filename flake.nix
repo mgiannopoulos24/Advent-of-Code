@@ -51,6 +51,9 @@
 
             # 2025 (Haskell)
             ghc
+
+            # 2026 (OCaml)
+            ocaml
           ];
         };
       }
